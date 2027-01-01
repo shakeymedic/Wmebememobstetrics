@@ -49,7 +49,7 @@
         <div class="p-6 bg-white">
             <p class="text-slate-700 mb-4">This application is an <strong>educational aide-mémoire</strong> for qualified medical professionals.</p>
             <div class="bg-red-50 border-l-4 border-red-500 p-4 mb-4">
-                <p class="font-bold text-red-800 text-sm">DOES NOT replace clinical judgement. Use at your own risk. Check local trust guidelines.</p>
+                <p class="font-bold text-red-800 text-sm">Designed to support, not replace, clinical judgement. Use at your own risk. Check local trust guidelines.</p>
             </div>
             <button class="w-full py-3 bg-blue-600 hover:bg-blue-700 text-white font-bold rounded-lg shadow-sm transition" onclick="acceptDisclaimer()">I Accept</button>
         </div>
@@ -99,6 +99,11 @@
         </div>
 
     </main>
+
+    <footer class="container mx-auto px-4 pb-24 pt-4 text-center">
+        <p class="text-xs text-slate-600">Educational aid to support, not replace, clinical judgement. Always follow local trust guidance.</p>
+        <p class="text-xs text-slate-600 mt-1">Content follows: Resuscitation Council UK Guidelines 2025; NICE NG235 Intrapartum care (last updated June 2026); NICE NG133 Hypertension in pregnancy (last updated April 2023); RCOG Green-top Guidelines 52, 50, 42, 20b, 56, 63 and 62; BASHH PID guideline 2019. Last reviewed January 2027.</p>
+    </footer>
 
     <div class="fixed bottom-6 right-6 z-50 flex flex-col items-end pointer-events-none">
         <div id="fab-menu" class="mb-4 flex flex-col items-end gap-3 transition-all duration-200 opacity-0 translate-y-4 pointer-events-none">
@@ -194,7 +199,7 @@
             steps: ['Sepsis Screen', 'Swabs (NAAT)', 'Antibiotics', 'Admit vs Discharge'],
             checklist: ['Pregnancy Test (Essential)', 'Swabs: Endocervical/Vaginal NAAT + MC&S', 'Outpatient Rx: IM Ceftriaxone 1g + Doxy 100mg BD (14d) + Metro 400mg BD (14d)', 'Inpatient Rx (Severe): IV Ceftriaxone 2g OD + Doxy 100mg BD (IV, or oral if tolerated); then oral Doxy 100mg BD + oral Metro 400mg BD to complete 14d (BASHH 2019)', 'Consider TOA if severe/sepsis: Requires Imaging (USS/CT)'],
             detail: [{"t": "Identify Severe Disease", "d": "Admit patients with signs of sepsis (fever >38°C, tachycardia), peritonism, a palpable adnexal mass (suggesting a tubo-ovarian abscess), or inability to tolerate oral therapy. Have a low threshold for admission to prevent long-term complications."}, {"t": "Gain Access & Send Bloods", "d": "Secure IV access for parenteral antibiotics and fluids. Send bloods to assess for inflammatory response and sepsis. Blood cultures should be taken if the patient is pyrexial."}, {"t": "Commence IV Antibiotics", "d": "Do not delay treatment waiting for results. Start broad-spectrum IV antibiotics immediately to cover likely pathogens (N. gonorrhoeae, C. trachomatis, anaerobes)."}, {"t": "Consult Gynaecology", "d": "All patients requiring admission for severe PID or suspected TOA need formal gynaecology review. A TOA may require ultrasound-guided drainage or surgical intervention if it does not respond to antibiotics."}],
-            links: [{ title: 'BASHH PID Guidelines', url: 'https://www.bashh.org/guidelines' }]
+            links: [{ title: 'BASHH PID Guideline 2019', url: 'https://www.bashh.org/resources/6/pid_2019' }]
         },
         {
             id: 'preeclampsia',
@@ -221,11 +226,11 @@
             name: 'Post Partum Haemorrhage',
             bg: "Primary PPH: >500ml within 24h. 4 Ts: Tone (70%), Trauma, Tissue, Thrombin. RCOG GTG 52.",
             dx: "Visible bleeding or instability. 'Boggy' uterus.",
-            steps: ['Call Help', 'Massage', 'Drugs', 'Manouevres', 'Theatre'],
+            steps: ['Call Help', 'Massage', 'Drugs', 'Manoeuvres', 'Theatre'],
             checklist: ['Call 2222 if >1000ml or Shock', 'Lie Flat + O2 + 2x Cannulae + Bloods', 'Mechanical: Fundal Massage + Bimanual Compression', 'Drug 1: Syntometrine IM or Syntocinon 5IU IV', 'Drug 2: Tranexamic Acid 1g IV', 'Drug 3: Carboprost 250mcg IM (rep every 15m)', 'Drug 4: Misoprostol 800mcg sublingual or PR', 'Surgical: Balloon tamponade / B-Lynch'],
             widget: 'pph',
             detail: [{"t": "Call Help & Activate MHP", "d": "PPH is a leading cause of maternal mortality. A multi-disciplinary response is essential. Activate the MHP early based on clinical assessment of blood loss (>1000ml) or haemodynamic instability."}, {"t": "Mechanical: Fundal Massage", "d": "The most common cause of PPH is uterine atony (Tone). Firmly massaging the uterine fundus through the abdomen stimulates mechanical contraction of the uterine muscle, compressing the spiral arteries and reducing blood flow."}, {"t": "Medical: Administer Uterotonics", "d": "Pharmacological agents are used to induce sustained uterine contraction. This is a stepwise process, starting with Syntocinon (Oxytocin) and adding other agents like Ergometrine and Carboprost if bleeding continues. Be aware of contraindications (e.g., Ergometrine in hypertension, Carboprost in asthma)."}, {"t": "Identify Cause (4 Ts)", "d": "Systematically assess for the cause: Tone: Uterine atony (most common). Trauma: Vaginal/cervical tears, uterine rupture. Requires examination. Tissue: Retained products of conception (placenta). Thrombin: Coagulopathy (can be cause or effect of PPH)."}],
-            links: [{ title: 'RCOG GTG 52: PPH', url: 'https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/prevention-and-management-of-postpartum-haemorrhage-green-top-guideline-no-52/' }]
+            links: [{ title: 'RCOG GTG 52: PPH', url: 'https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/prevention-and-management-of-postpartum-haemorrhage-green-top-guideline-no-52/' }, { title: 'NICE NG235: Intrapartum care', url: 'https://www.nice.org.uk/guidance/ng235' }]
         },
         {
             id: 'cord',
@@ -240,7 +245,7 @@
         {
             id: 'shoulder',
             name: 'Shoulder Dystocia',
-            bg: "Ant shoulder impacts pubic symphysis. 'Turtle Sign'. Bone emergency. RCOG GTG 42.",
+            bg: "Ant shoulder impacts pubic symphysis. 'Turtle Sign'. Bony emergency. RCOG GTG 42.",
             dx: "Failure of restitution. Standard traction fails.",
             steps: ['Call Help', 'McRoberts', 'Suprapubic', 'Internal Manoeuvres', 'Roll'],
             checklist: ['Call Help (Anaes + Paeds). Stop Pushing. Flat bed.', 'McRoberts: Flex hips hyperflexed against abdomen', 'Suprapubic Pressure: Constant or rocking', 'Internal: Episiotomy, Rubin II / Woods Screw', 'Remove Posterior Arm', 'Roll: All Fours (Gaskin)'],
